@@ -80,6 +80,14 @@
     "source": "City of SCS — City Calendar"
   },
   {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13797/639311887560000000",
+    "title": "Tunnel of Lights!",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13797",
+    "isoDate": "2026-11-25T13:32:36.000Z",
+    "snippet": "Event date: December 13, 2026 Event Time: 05:00 PM - 09:00 PM Location: 24800 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
     "id": "https://www.scsmi.net/m/calendar/event/detail/13789/639311887560000000",
     "title": "Tunnel of Lights!",
     "link": "https://www.scsmi.net/m/calendar/event/detail/13789",
@@ -790,13 +798,5 @@
     "isoDate": "2026-06-12T20:29:07.000Z",
     "snippet": "The City is pleased to officially welcome Express Waste Services as the new trash collection provider for the community.",
     "source": "City of SCS — City News"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13546/639165928060000000",
-    "title": "Grand Opening - Kyte Monroe Courts",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13546",
-    "isoDate": "2026-06-09T14:06:46.000Z",
-    "snippet": "Event date: June 22, 2026 Event Time: 06:00 PM - 07:00 PM Location: 32701 Harper St. Clair Shores, MI 48082",
-    "source": "City of SCS — City Calendar"
   }
 ]
