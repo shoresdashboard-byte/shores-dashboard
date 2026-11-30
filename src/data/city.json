@@ -88,6 +88,14 @@
     "source": "City of SCS — City Calendar"
   },
   {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13798/639311887560000000",
+    "title": "Tunnel of Lights!",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13798",
+    "isoDate": "2026-11-25T13:32:36.000Z",
+    "snippet": "Event date: December 14, 2026 Event Time: 05:00 PM - 09:00 PM Location: 24800 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
     "id": "https://www.scsmi.net/m/calendar/event/detail/13789/639311887560000000",
     "title": "Tunnel of Lights!",
     "link": "https://www.scsmi.net/m/calendar/event/detail/13789",
@@ -173,6 +181,14 @@
     "link": "https://www.scsmi.net/m/calendar/event/detail/13333",
     "isoDate": "2026-11-19T14:55:12.000Z",
     "snippet": "Event date: December 3, 2026 Event Time: 07:00 PM - 10:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13591/639293777840000000",
+    "title": "Communications Comission Meeting",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13591",
+    "isoDate": "2026-11-04T14:29:44.000Z",
+    "snippet": "Event date: December 14, 2026 Event Time: 04:00 PM - 05:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
     "source": "City of SCS — City Calendar"
   },
   {
@@ -782,21 +798,5 @@
     "isoDate": "2026-06-17T16:00:21.000Z",
     "snippet": "Event date: June 18, 2026 Event Time: 06:00 PM - 07:30 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
     "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13328/639172076140000000",
-    "title": "Zoning Board of Appeals",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13328",
-    "isoDate": "2026-06-16T16:53:34.000Z",
-    "snippet": "Event date: July 2, 2026 Event Time: 07:00 PM - 10:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
-    "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/CivicAlerts.aspx?aid=987/639168749470000000",
-    "title": "Express Waste Contract Begins June 15",
-    "link": "https://www.scsmi.net/CivicAlerts.aspx?aid=987",
-    "isoDate": "2026-06-12T20:29:07.000Z",
-    "snippet": "The City is pleased to officially welcome Express Waste Services as the new trash collection provider for the community.",
-    "source": "City of SCS — City News"
   }
 ]
