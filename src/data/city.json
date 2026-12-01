@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13481/639317159230000000",
+    "title": "Beautification Commission Meeting",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13481",
+    "isoDate": "2026-12-01T15:58:43.000Z",
+    "snippet": "Event date: December 9, 2026 Event Time: 06:00 PM - 08:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
     "id": "https://www.scsmi.net/Calendar.aspx?EID=13591/639316219450000000",
     "title": "Communications Commission Meeting",
     "link": "https://www.scsmi.net/Calendar.aspx?EID=13591",
@@ -109,6 +117,14 @@
     "link": "https://www.scsmi.net/Calendar.aspx?EID=13798",
     "isoDate": "2026-11-25T13:32:36.000Z",
     "snippet": "Event date: December 14, 2026 Event Time: 05:00 PM - 09:00 PM Location: 24800 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13799/639311887560000000",
+    "title": "Tunnel of Lights!",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13799",
+    "isoDate": "2026-11-25T13:32:36.000Z",
+    "snippet": "Event date: December 15, 2026 Event Time: 05:00 PM - 09:00 PM Location: 24800 Jefferson Ave. St. Clair Shores, MI 48081",
     "source": "City of SCS — City Calendar"
   },
   {
@@ -781,22 +797,6 @@
     "link": "https://www.scsmi.net/Calendar.aspx?EID=13316",
     "isoDate": "2026-06-24T13:35:43.000Z",
     "snippet": "Event date: July 7, 2026 Event Time: 07:00 PM - 09:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
-    "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13375/639173808170000000",
-    "title": "Planning Commission",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13375",
-    "isoDate": "2026-06-18T17:00:17.000Z",
-    "snippet": "Event date: June 23, 2026 Event Time: 07:00 PM - 10:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
-    "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13242/639172989790000000",
-    "title": "Music by the Lake - CANCELLED",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13242",
-    "isoDate": "2026-06-17T18:16:19.000Z",
-    "snippet": "Event date: June 17, 2026 Event Time: 07:00 PM - 09:00 PM Location: 32400 Jefferson Ave. St. Clair Shores, MI 48081",
     "source": "City of SCS — City Calendar"
   }
 ]
