@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13591/639316219450000000",
+    "title": "Communications Commission Meeting",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13591",
+    "isoDate": "2026-11-30T13:52:25.000Z",
+    "snippet": "Event date: December 14, 2026 Event Time: 04:00 PM - 05:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13455/639316218310000000",
+    "title": "Historical Commission Meeting",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13455",
+    "isoDate": "2026-11-30T13:50:31.000Z",
+    "snippet": "Event date: December 1, 2026 Event Time: 07:00 PM - 08:00 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
     "id": "https://www.scsmi.net/Calendar.aspx?EID=13282/639311889610000000",
     "title": "Tree Lighting Ceremony",
     "link": "https://www.scsmi.net/Calendar.aspx?EID=13282",
@@ -781,22 +797,6 @@
     "link": "https://www.scsmi.net/Calendar.aspx?EID=13242",
     "isoDate": "2026-06-17T18:16:19.000Z",
     "snippet": "Event date: June 17, 2026 Event Time: 07:00 PM - 09:00 PM Location: 32400 Jefferson Ave. St. Clair Shores, MI 48081",
-    "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13351/639172956160000000",
-    "title": "Sign Arbitration",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13351",
-    "isoDate": "2026-06-17T17:20:16.000Z",
-    "snippet": "Event date: June 25, 2026 Event Time: 09:00 AM - 10:00 AM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
-    "source": "City of SCS — City Calendar"
-  },
-  {
-    "id": "https://www.scsmi.net/Calendar.aspx?EID=13441/639172908210000000",
-    "title": "TIFA/Brownfield",
-    "link": "https://www.scsmi.net/Calendar.aspx?EID=13441",
-    "isoDate": "2026-06-17T16:00:21.000Z",
-    "snippet": "Event date: June 18, 2026 Event Time: 06:00 PM - 07:30 PM Location: 27600 Jefferson Ave. St. Clair Shores, MI 48081",
     "source": "City of SCS — City Calendar"
   }
 ]
