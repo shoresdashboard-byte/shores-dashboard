@@ -176,6 +176,14 @@
     "source": "City of SCS — City Calendar"
   },
   {
+    "id": "https://www.scsmi.net/Calendar.aspx?EID=13802/639311887560000000",
+    "title": "Tunnel of Lights!",
+    "link": "https://www.scsmi.net/Calendar.aspx?EID=13802",
+    "isoDate": "2026-11-25T13:32:36.000Z",
+    "snippet": "Event date: December 18, 2026 Event Time: 05:00 PM - 09:00 PM Location: 24800 Jefferson Ave. St. Clair Shores, MI 48081",
+    "source": "City of SCS — City Calendar"
+  },
+  {
     "id": "https://www.scsmi.net/m/calendar/event/detail/13789/639311887560000000",
     "title": "Tunnel of Lights!",
     "link": "https://www.scsmi.net/m/calendar/event/detail/13789",
@@ -789,14 +797,6 @@
     "link": "https://www.scsmi.net/CivicAlerts.aspx?aid=990",
     "isoDate": "2026-07-10T13:53:18.000Z",
     "snippet": "As part of the ongoing Jefferson Relief Sewer Project, paving operations on Jefferson Avenue between 9 Mile Road and Fresard Street are scheduled to begin today. The contractor is working from 9 Mile north to Fresard.",
-    "source": "City of SCS — City News"
-  },
-  {
-    "id": "https://www.scsmi.net/CivicAlerts.aspx?aid=989/639189225070000000",
-    "title": "Chipper Service for Storm Debris",
-    "link": "https://www.scsmi.net/CivicAlerts.aspx?aid=989",
-    "isoDate": "2026-07-06T13:15:07.000Z",
-    "snippet": "The City has hired a contractor who will be driving the garbage routes this week with a chipper truck to collect branches, tree limbs, etc.",
     "source": "City of SCS — City News"
   }
 ]
